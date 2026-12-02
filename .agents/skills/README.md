@@ -10,13 +10,16 @@ Project skills for managing the CV, events, and travel map. They follow the open
 │   └── SKILL.md
 ├── add-event/
 │   └── SKILL.md
-└── add-place/
+├── add-place/
+│   └── SKILL.md
+└── tailor-cv/
     └── SKILL.md
 
 .claude/skills/                    # Claude Code only scans here; symlinks avoid copies
 ├── add-book -> ../../.agents/skills/add-book
 ├── add-event -> ../../.agents/skills/add-event
-└── add-place -> ../../.agents/skills/add-place
+├── add-place -> ../../.agents/skills/add-place
+└── tailor-cv -> ../../.agents/skills/tailor-cv
 ```
 
 Claude Code follows the SKILL.md format but discovers skills only under `.claude/skills/` (project, personal, or plugin), so the per-skill symlinks keep one source of truth. Other clients scan `.agents/skills/` directly.
@@ -40,11 +43,12 @@ The Markdown body holds the procedure. Keep it focused and under 500 lines; move
 
 ## Available skills
 
-| Skill       | Use when                                                                   |
-| ----------- | -------------------------------------------------------------------------- |
-| `add-book`  | Adding, logging, or including a book in the CV reading list                |
-| `add-event` | Adding a conference, talk, meetup, or event to the CV relevant events list |
-| `add-place` | Adding a city, landmark, or visited/lived place to the travel map          |
+| Skill       | Use when                                                                                |
+| ----------- | --------------------------------------------------------------------------------------- |
+| `add-book`  | Adding, logging, or including a book in the CV reading list                             |
+| `add-event` | Adding a conference, talk, meetup, or event to the CV relevant events list              |
+| `add-place` | Adding a city, landmark, or visited/lived place to the travel map                       |
+| `tailor-cv` | Tailoring the CV PDF to a specific job post (ATS/recruiter optimization); never commits |
 
 Agents select skills by matching their `description`; explicit `/skill-name` invocation is a client-specific shortcut, not part of the standard.
 
