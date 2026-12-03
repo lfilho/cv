@@ -38,7 +38,8 @@ Extract, explicitly:
 - Recurring keywords and **exact phrasing** — these go into the CV verbatim where truthful, since ATS matching is
   largely literal
 
-Write these down before editing; they are the rubric every rewrite is checked against.
+Write these down before editing; they are the rubric every rewrite is checked against. Quote the posting's lines
+**verbatim** — they are cited in the final justification table (section 5).
 
 ## 3. Tailor `src/components/cv/cvData.ts` (this file only)
 
@@ -55,6 +56,8 @@ Edit nothing else. Fields worth tailoring:
 
 Rules:
 
+- **Justify before you edit.** For each field you touch, note the posting line it answers, so you can quote it in
+  the final justification table. A change you cannot trace to the posting text does not belong in the diff.
 - All roles are fair game, including old ones. Reorder and re-emphasize bullets so the most relevant achievements
   come **first**; de-emphasize (do not delete) what the posting does not care about.
 - Mirror the posting's keywords and phrasing **only where it is truthful**. Rewording, reordering, emphasis, and
@@ -79,8 +82,22 @@ Rules:
 Run `npm run build`. The `postbuild` step regenerates the PDF at
 `public/cv/pdf/Luiz_Filho_-_Software_Engineering_Leadership_Resume.pdf`.
 
-**Success** — report done. Summarize the tailoring choices (what was reworded, reordered, or added, and which
-posting keywords were mirrored), state the page count, and remind the user everything is unstaged for manual review.
+**Success** — report done. State the page count, remind the user everything is unstaged for manual review, then
+report **every** change with its own justification, as a Markdown table: `Change | Posting evidence | Why`.
+
+- One row per change: the intro lead, each rewritten or reordered bullet, each keyword added, each keyword removed,
+  and each edit made only to fit the page limit. No change skips a row.
+- `Change` names the field and the exact text added, reworded, reordered or dropped — short enough to scan, never
+  just "tailored the Coursera section".
+- `Posting evidence` is a **short verbatim quote** from the posting: the phrase the change mirrors. Use the
+  posting's own words — `"establish DevOps capabilities… CI/CD, automated testing"`, not "DevOps focus". Write `—`
+  when a change was made purely for the page budget.
+- `Why` states what the change buys: which rubric line the bullet now answers, which ATS token it introduces, or
+  which line of space it protects.
+- Group rows by CV section (introduction, then each employer in order, then keywords, then removals) and close with
+  the posting requirements Luiz cannot truthfully claim, so the gaps stay visible.
+- The reader must be able to check every row against the posting without reopening the diff. If a row needs a quote
+  the posting does not contain, the edit was not justified — revert it before reporting.
 
 **Fails with the page-limit error** (`CV PDF is N pages long, but the standard CV must stay within 2 pages`):
 the PDF is written **before** the check, so the over-limit file already exists at the path above.
