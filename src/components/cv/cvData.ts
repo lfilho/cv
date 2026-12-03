@@ -46,7 +46,9 @@ export const cvData: CVData = {
         company: 'Topmate.io (mentorship platform)',
         positions: ['Mentor'],
         keywords: ['Mentorship', 'People Development'],
-        shortDescription: [`<strong>Top 1% mentor globally</strong> and <strong>top 100 in Canada</strong>`],
+        shortDescription: [
+          `<strong>Top 1% mentor globally</strong> and <strong>top 100 in Canada</strong>, on a mentorship marketplace connecting independent experts with members`,
+        ],
         description: [`<strong>Top 1% mentor globally</strong> and <strong>top 100 in Canada</strong>`],
       },
       {
@@ -57,9 +59,14 @@ export const cvData: CVData = {
         keywords: [
           'Ed-tech',
           'Agentic AI',
+          'AI Agents',
           'AI Workflows',
+          'Process Automation',
           'Workflow Automation',
           'AI Engineering',
+          'Technology Operations',
+          'Business Metrics',
+          'KPIs',
           'Developer Experience',
           'Platform Engineering',
           'Platform Modernization',
@@ -83,8 +90,8 @@ export const cvData: CVData = {
           `<strong>Drove AI, automation and engineering practices with measured ROI</strong>: prototyped agentic workflows into the product development lifecycle, reaching 95%+ adoption and +20% PR throughput in the first 6 months with a flat defect rate`,
           `<strong>Unlocked $millions in new recurring Enterprise revenue</strong> with new SKUs and features across SkillSets, Employability, Career Academy and Admin, with no added headcount`,
           `<strong>Saved $6-figures per quarter with improved cross-dept processes</strong>, real-time business metrics and accountability, improving executive decision-making quality and speed`,
-           `<strong>Organizational growth</strong>: led several teams and charters, hired and promoted engineers to Senior, Staff, Sr. Staff and Manager`,
-          `<strong>Championed team culture and well-being</strong> by authoring org-wide DE&I policies and mental health policies; raised our hiring pipeline's diversity by ~10% and held the highest retention rate in the org`,
+          `<strong>Organizational growth</strong>: led several teams and charters, hired and promoted engineers to Senior, Staff, Sr. Staff and Manager`,
+          `<strong>Championed team culture and well-being</strong> by authoring org-wide DE&I and mental health policies; raised our hiring pipeline's diversity by ~10% and held the highest retention rate in the org`,
         ],
         description: [
           `Owned Developer Experience & Quality, the AI PDLC and Enterprise, leading several teams and charters — from 6 engineers to 25 engineers and 2 managers within a ~700-person engineering org at a ~2,500-employee, publicly traded company:`,
@@ -120,6 +127,7 @@ export const cvData: CVData = {
           'Cloud Infrastructure',
           'Architecture',
           'Integrations',
+          'API Integration',
           'Compliance',
           'Agile Methodologies',
           'People Management',
@@ -155,10 +163,10 @@ export const cvData: CVData = {
           ],
         ],
         shortDescription: [
-          `<strong>At Amazon Payments</strong>: led a cross-functional team to deliver the end-to-end payments integration for Amazon Turkey (amazon.com.tr), involving international and cross-department collaboration and materializing Amazon's expansion in Europe; drove early adoption of PSD2 regulations, ensuring European market compliance ahead of competitors; owned Payment on Delivery for India market`,
+          `<strong>At Amazon Payments</strong>: led the cross-functional delivery of the end-to-end payments integration for Amazon Turkey (amazon.com.tr), coordinating partners and vendors across multiple countries and materializing Amazon's expansion in Europe; drove early adoption of PSD2 regulations for European market compliance; owned Payment on Delivery for India market`,
           `<strong>At AWS Route53</strong>: hired and grew a team from scratch; measurably improved operational efficiency, accessibility, and usability across five different products; owned multiple product roadmaps and delivered two global product launches, expanding AWS Route53's presence into new markets and regions`,
-          `<strong>Drove organizational change and fostered inclusion:</strong> improved our sourcing efficiency by ~32% and our pipeline's diversity by ~11%; championed an engineering-wide policy to promote inclusion and belonging; as a certified Cultural Competences for Teams instructor, trained hundreds of leaders and engineers around diversity and inclusion`,
-          `<strong>Mentored and supported other managers:</strong> served on the Software Engineering Manager Peer Advisory board, providing guidance and support to peers`,
+          `<strong>Drove organizational change and fostered inclusion:</strong> improved our sourcing efficiency by ~32% and our pipeline's diversity by ~11%; championed an engineering-wide inclusion policy; as a certified Cultural Competences for Teams instructor, trained hundreds of leaders and engineers`,
+          `<strong>Mentored other managers:</strong> served on the Software Engineering Manager Advisory board, helping new managers succeed`,
         ],
       },
       {
@@ -223,6 +231,7 @@ export const cvData: CVData = {
           'BPM',
           'BPMN',
           'Process Discovery',
+          'Onboarding',
           'Software Testing',
           'Freetest',
           'Testlink',
@@ -309,6 +318,7 @@ export const cvData: CVData = {
         keywords: [
           'Node',
           'MongoDB',
+          'Databases',
           'Javascript',
           'Require',
           'Backbone',
@@ -370,7 +380,7 @@ export const cvData: CVData = {
           ],
         ],
         shortDescription: [
-          `Full-stack engineer on the Government's <strong>Human Capital Management (HCM) system</strong>: payroll and HR workflows for 200k+ people, with measurable performance, usability and accessibility improvements that reduced administrative effort`,
+          `Full-stack engineer on the Government's <strong>Human Capital Management (HCM) and HR systems</strong>: payroll and HR operations for 200k+ people, with measurable performance, usability and accessibility improvements that reduced administrative effort`,
         ],
       },
       {
