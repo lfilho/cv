@@ -4,6 +4,9 @@ dist/
 # generated types
 .astro/
 
+# per-application cover letter specs and PDFs
+cover-letters/
+
 # dependencies
 node_modules/
 

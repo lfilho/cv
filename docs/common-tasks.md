@@ -57,6 +57,30 @@ All CV content lives in `src/components/cv/cvData.ts` as structured TypeScript d
 5. Run `npm run build` to regenerate the PDF.
 6. Check `public/cv/pdf/` for the updated PDF. The build fails if the standard CV PDF exceeds 2 pages.
 
+## Generating a Cover Letter
+
+Every tailoring run produces a cover letter as well, unless the request is CV-only ("tailor only CV", "no cover
+letter"); "cover letter for <link>" produces the letter without touching the CV. Cover letters are per-application
+artifacts and never part of the site build. Write a spec, then build it:
+
+```json
+// cover-letters/<company-slug>.json
+{
+  "company": "Elevation Capital",
+  "role": "Head of Engineering",
+  "rows": [{ "lookingFor": "posting requirement", "professional": "CV evidence that answers it" }]
+}
+```
+
+```bash
+npm run cover-letter -- cover-letters/elevation-capital.json
+```
+
+The script writes `cover-letters/<company-slug>.pdf` on US Letter using the CV letterhead, renders `rows` as the
+"The person you're looking for" / "The professional I am" table, and fails if the letter exceeds one page. The
+salutation, opening paragraph, closing and signature are fixed in `src/lib/cover-letter.js`. `cover-letters/` is
+gitignored.
+
 ## Adding a New CV Section
 
 1. Create a component in `src/components/cv/sections/<name>/`.

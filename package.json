@@ -24,6 +24,7 @@
         "lint": "prettier --write  \"**/*.{js,mjs,cjs,jsx,ts,tsx,md,mdx,astro}\" && eslint --fix \"src/**/*.{js,mjs,cjs,ts,jsx,tsx,astro}\"",
         "start": "astro dev",
         "build": "astro build",
+        "cover-letter": "node src/lib/cover-letter.js",
         "postbuild": "node src/lib/pdf-generator.js && node src/lib/html-to-markdown.ts",
         "travel:stats": "node src/lib/travel-stats.ts",
         "preview": "astro preview",
