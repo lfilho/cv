@@ -1026,6 +1026,7 @@ export const cvData: CVData = {
   ],
   books: {
     software: [
+      { title: 'Patterns for Building AI Agents', author: 'Sam Bhagwat, Michelle Gienow' },
       { title: 'Shape Up: ', subtitle: 'Stop Running in Circles and Ship Work that Matters', author: 'Ryan Singer' },
       { title: 'Mastering Vim', author: 'Jovica Ilic' },
       { title: 'The End of Privacy', author: 'B.J. Mendelson' },
